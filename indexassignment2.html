@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>My Restaurant</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Reserve</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="intro">
+    <h2>Welcome to My Restaurant</h2>
+    <p>We serve fresh and tasty food just for you!</p>
+  </section>
+
+  <section class="menu">
+    <h2>Menu</h2>
+    <div class="menu-section">
+      <h3>Starters</h3>
+      <ul>
+        <li>Spring Rolls</li>
+        <li>Garlic Bread</li>
+        <li>French Fries</li>
+      </ul>
+    </div>
+    <div class="menu-section">
+      <h3>Main Course</h3>
+      <ul>
+        <li>Veg Burger</li>
+        <li>Pasta Alfredo</li>
+        <li>Margherita Pizza</li>
+      </ul>
+    </div>
+    <div class="menu-section">
+      <h3>Drinks</h3>
+      <ul>
+        <li>Orange Juice</li>
+        <li>Milkshake</li>
+        <li>Tea / Coffee</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reservation-form">
+    <h2>Book a Table</h2>
+    <form>
+      <label>Name:</label>
+      <input type="text" placeholder="Your Name" required>
+
+      <label>Email:</label>
+      <input type="email" placeholder="Your Email" required>
+
+      <label>Date:</label>
+      <input type="date" required>
+
+      <label>Guests:</label>
+      <input type="number" min="1" max="20" required>
+
+      <button type="submit">Reserve</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 My Restaurant | Designed by Me</p>
+  </footer>
+
+</body>
+</html>
